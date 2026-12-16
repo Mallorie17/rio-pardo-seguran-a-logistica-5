@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviço 02 — Segurança no Transporte Rodoviário e Florestal | Rio Pardo Segurança Logística</title>
+  <meta name="description" content="Rio Pardo Segurança Logística e Patrimonial Ltda. Especializada em segurança patrimonial, logística, rodoviária e florestal no polo industrial de Ribas do Rio Pardo - MS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --royal: #3B69B1;
+      --royal-bright: #4577C7;
+      --navy: #1B365D;
+      --navy-deep: #122542;
+      --horizon: #6B9ADB;
+      --horizon-light: #8DB6F0;
+      --white: #FFFFFF;
+      --bg-soft: #F3F7FD;
+      --bg-card: #FFFFFF;
+      --text-main: #1B365D;
+      --text-muted: #4A6082;
+      --border-light: rgba(59, 105, 177, 0.16);
+      --shadow-sm: 0 6px 20px rgba(27, 54, 93, 0.08);
+      --shadow-md: 0 14px 34px rgba(27, 54, 93, 0.14);
+      --shadow-lg: 0 24px 54px rgba(18, 37, 66, 0.25);
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Montserrat', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* TOP STATUS BAR */
+    .top-bar {
+      background: var(--navy-deep);
+      color: var(--white);
+      font-size: 0.82rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(107, 154, 219, 0.22);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .status-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: #DCE9FC;
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #4ADE80;
+      box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+      animation: pulseGreen 2s infinite;
+    }
+
+    @keyframes pulseGreen {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+    }
+
+    .top-meta {
+      display: flex;
+      gap: 20px;
+      color: #B7CEF2;
+      font-weight: 500;
+    }
+
+    /* NAVBAR EM DESTAQUE */
+    header.navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: linear-gradient(90deg, #122542 0%, #1B365D 45%, #2A5294 100%);
+      backdrop-filter: blur(12px);
+      border-bottom: 3px solid var(--horizon-light);
+      box-shadow: 0 10px 30px rgba(18, 37, 66, 0.45);
+      transition: var(--transition);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 86px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1.25rem;
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.68rem;
+      color: var(--horizon-light);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid rgba(141, 182, 240, 0.35);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid transparent;
+      transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .nav-btn .caret {
+      font-size: 0.72rem;
+      transition: transform 0.25s ease;
+      color: var(--horizon-light);
+    }
+
+    /* Destaque ao passar o mouse sobre os botões do menu */
+    .nav-item:hover > .nav-btn,
+    .nav-btn:hover {
+      background: linear-gradient(135deg, #4A7ED0 0%, #6B9ADB 100%);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.65);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(107, 154, 219, 0.55), 0 0 0 2px rgba(255, 255, 255, 0.2);
+    }
+
+    .nav-item:hover > .nav-btn .caret {
+      transform: rotate(180deg);
+      color: var(--white);
+    }
+
+    /* Submenu Dropdown */
+    .submenu {
+      position: absolute;
+      top: calc(100% + 10px);
+      left: 0;
+      min-width: 225px;
+      background: var(--navy-deep);
+      border: 1.5px solid var(--horizon-light);
+      border-radius: 14px;
+      padding: 8px;
+      box-shadow: 0 18px 40px rgba(12, 26, 48, 0.55);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
+      z-index: 1100;
+    }
+
+    /* Ponte invisível para o mouse não perder o foco ao descer para o submenu */
+    .submenu::before {
+      content: '';
+      position: absolute;
+      top: -12px;
+      left: 0;
+      right: 0;
+      height: 12px;
+    }
+
+    .nav-item:hover .submenu,
+    .nav-item.submenu-open .submenu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .submenu li a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 15px;
+      border-radius: 9px;
+      color: #E3EEFF;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      border-left: 3px solid transparent;
+    }
+
+    .submenu li a:hover {
+      background: linear-gradient(90deg, rgba(69, 119, 199, 0.85) 0%, rgba(107, 154, 219, 0.45) 100%);
+      color: var(--white);
+      border-left-color: #FFFFFF;
+      padding-left: 20px;
+      box-shadow: 0 4px 12px rgba(27, 54, 93, 0.35);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--royal-bright) 0%, var(--royal) 100%);
+      color: var(--white);
+      box-shadow: 0 8px 22px rgba(59, 105, 177, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, var(--horizon) 0%, var(--royal-bright) 100%);
+      box-shadow: 0 12px 28px rgba(107, 154, 219, 0.52);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--navy);
+      box-shadow: 0 10px 26px rgba(18, 37, 66, 0.25);
+    }
+
+    .btn-white:hover {
+      transform: translateY(-2px);
+      background: #EEF5FF;
+    }
+
+    .btn-outline-white {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-outline-white:hover {
+      background: var(--white);
+      color: var(--navy);
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.3);
+      color: var(--white);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      position: relative;
+      background: radial-gradient(circle at 78% 42%, #4A7ED0 0%, #3B69B1 42%, #1B365D 100%);
+      color: var(--white);
+      padding: 86px 0 96px;
+      overflow: hidden;
+    }
+
+    /* Concentric radar rings inspired by official logo */
+    .radar-bg {
+      position: absolute;
+      right: -8%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 780px;
+      height: 780px;
+      pointer-events: none;
+      opacity: 0.22;
+    }
+
+    .radar-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.28) 0%, rgba(107,154,219,0.08) 70%, transparent 100%);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .radar-ring:nth-child(2) { inset: 90px; }
+    .radar-ring:nth-child(3) { inset: 180px; }
+    .radar-ring:nth-child(4) { inset: 270px; }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(27, 54, 93, 0.65);
+      border: 1px solid rgba(141, 182, 240, 0.45);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #E3EEFF;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.1vw, 3.45rem);
+      font-weight: 900;
+      line-height: 1.1;
+      margin-bottom: 18px;
+      text-shadow: 0 4px 20px rgba(18, 37, 66, 0.25);
+    }
+
+    .hero h1 span {
+      color: #B4D2FF;
+    }
+
+    .hero-slogan {
+      font-size: 1.18rem;
+      font-weight: 600;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.12);
+      border-left: 4px solid var(--white);
+      padding: 12px 18px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      font-size: 1.03rem;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 38px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    .metric-item span {
+      font-size: 0.82rem;
+      color: #D2E4FF;
+      font-weight: 500;
+    }
+
+    /* HERO LOGO SHOWCASE CARD */
+    .logo-showcase {
+      background: linear-gradient(160deg, rgba(59, 105, 177, 0.9) 0%, rgba(27, 54, 93, 0.95) 100%);
+      border: 2px solid rgba(255, 255, 255, 0.28);
+      border-radius: 26px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo-showcase::before {
+      content: '';
+      position: absolute;
+      inset: -40px;
+      background: radial-gradient(circle, rgba(107, 154, 219, 0.35) 0%, transparent 68%);
+      pointer-events: none;
+    }
+
+    .logo-emblem-wrap {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo-wordmark-main {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 2.15rem;
+      letter-spacing: 0.05em;
+      color: var(--white);
+      margin-top: 14px;
+      line-height: 1.05;
+    }
+
+    .logo-wordmark-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.16em;
+      color: var(--white);
+      margin-top: 6px;
+    }
+
+    .logo-pillars-mini {
+      position: relative;
+      z-index: 1;
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      text-align: left;
+    }
+
+    .logo-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.78rem;
+      color: #EAF2FF;
+    }
+
+    .logo-pill strong {
+      display: block;
+      color: var(--white);
+      font-size: 0.82rem;
+      margin-bottom: 2px;
+    }
+
+    /* SECTION HEADERS */
+    section {
+      padding: 86px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 54px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: rgba(59, 105, 177, 0.12);
+      color: var(--royal);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1.03rem;
+    }
+
+    /* APRESENTAÇÃO & CONTEXTO SUZANO */
+    .about-section {
+      background: var(--bg-soft);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .about-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .about-card h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .about-card p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+      font-size: 0.98rem;
+    }
+
+    .about-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .ficha-box {
+      background: linear-gradient(155deg, var(--navy) 0%, var(--royal) 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .ficha-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .ficha-list li {
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.9rem;
+    }
+
+    .ficha-list li:last-child {
+      border-bottom: none;
+    }
+
+    .ficha-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #B4D2FF;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    /* MISSÃO, VISÃO E VALORES */
+    .mvv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-bottom: 34px;
+    }
+
+    .mvv-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-sm);
+      border-top: 5px solid var(--royal);
+      border-left: 1px solid var(--border-light);
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+
+    .mvv-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .mvv-card.vision {
+      border-top-color: var(--navy);
+    }
+
+    .mvv-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--royal) 0%, var(--horizon) 100%);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+    }
+
+    .mvv-card h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .mvv-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+    }
+
+    .valores-wrapper {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 55%, var(--royal) 100%);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      color: var(--white);
+      box-shadow: var(--shadow-md);
+    }
+
+    .valores-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .valores-header h3 {
+      font-size: 1.5rem;
+    }
+
+    .valores-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .valor-item {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(141, 182, 240, 0.32);
+      border-radius: 14px;
+      padding: 18px;
+      backdrop-filter: blur(4px);
+      transition: var(--transition);
+    }
+
+    .valor-item:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-2px);
+    }
+
+    .valor-item strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .valor-item span {
+      font-size: 0.88rem;
+      color: #DCE9FC;
+    }
+
+    /* PORTFÓLIO DE SERVIÇOS (04 PILARES) */
+    .services-section {
+      background: var(--bg-soft);
+    }
+
+    .pillar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .pillar-tab {
+      background: var(--white);
+      color: var(--navy);
+      border: 1.5px solid rgba(59, 105, 177, 0.25);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .pillar-tab:hover {
+      border-color: var(--royal);
+      color: var(--royal);
+    }
+
+    .pillar-tab.active {
+      background: linear-gradient(135deg, var(--royal) 0%, var(--navy) 100%);
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: 0 8px 20px rgba(27, 54, 93, 0.25);
+    }
+
+    .price-toggle-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .toggle-btn {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillars-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    .pillar-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      transition: var(--transition);
+    }
+
+    .pillar-card.hidden {
+      display: none;
+    }
+
+    .pillar-head {
+      background: linear-gradient(120deg, var(--navy) 0%, var(--royal) 75%, var(--horizon) 100%);
+      color: var(--white);
+      padding: 26px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .pillar-head-info {
+      max-width: 780px;
+    }
+
+    .pillar-code {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .pillar-head h3 {
+      font-size: 1.42rem;
+      margin-bottom: 6px;
+    }
+
+    .pillar-head p {
+      font-size: 0.93rem;
+      color: #E3EEFF;
+    }
+
+    .service-table-wrap {
+      overflow-x: auto;
+    }
+
+    table.service-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    table.service-table th {
+      background: #EDF3FC;
+      color: var(--navy);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 14px 32px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    table.service-table td {
+      padding: 15px 32px;
+      border-bottom: 1px solid #EEF3FA;
+      font-size: 0.94rem;
+      vertical-align: middle;
+    }
+
+    table.service-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.service-table tr:hover td {
+      background: #F8FBFF;
+    }
+
+    .service-name {
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .service-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--royal);
+      flex-shrink: 0;
+    }
+
+    .price-badge {
+      display: inline-block;
+      background: rgba(59, 105, 177, 0.1);
+      color: var(--royal);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(59, 105, 177, 0.2);
+      white-space: nowrap;
+    }
+
+    body.hide-prices .price-col {
+      display: none;
+    }
+
+    /* IDENTIDADE VISUAL & SIMBOLOGIA DA LOGO */
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .palette-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .swatch-card {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      background: var(--white);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .swatch-color {
+      height: 92px;
+      padding: 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+
+    .swatch-body {
+      padding: 16px;
+      flex-grow: 1;
+    }
+
+    .swatch-body h4 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .swatch-codes {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--royal);
+      margin-bottom: 8px;
+    }
+
+    .swatch-body p {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .logo-anatomy-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .logo-anatomy-card h3 {
+      font-size: 1.3rem;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .anatomy-list li {
+      display: flex;
+      gap: 14px;
+      padding: 13px 0;
+      border-bottom: 1px solid #EEF3FA;
+    }
+
+    .anatomy-list li:last-child {
+      border-bottom: none;
+    }
+
+    .anatomy-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--royal);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .anatomy-list strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.96rem;
+      margin-bottom: 3px;
+    }
+
+    .anatomy-list p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    /* CTA / CONTATO B2B */
+    .cta-section {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 45%, var(--royal) 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta-content h2 {
+      font-size: clamp(1.85rem, 3vw, 2.5rem);
+      margin-bottom: 16px;
+    }
+
+    .cta-content p {
+      color: #DCE9FC;
+      margin-bottom: 24px;
+      font-size: 1.02rem;
+    }
+
+    .cta-highlights li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .check-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--horizon);
+      color: var(--navy-deep);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+    }
+
+    .quote-form {
+      background: var(--white);
+      color: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .quote-form h3 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+
+    .quote-form .form-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1.5px solid #D3E1F5;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      color: var(--navy);
+      transition: var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--royal);
+      box-shadow: 0 0 0 3px rgba(59, 105, 177, 0.15);
+    }
+
+    .form-feedback {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: #E6F7ED;
+      border: 1px solid #86EFAC;
+      color: #14532D;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--navy-deep);
+      color: #C4D7F5;
+      padding: 60px 0 28px;
+      border-top: 4px solid var(--royal);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(107, 154, 219, 0.2);
+    }
+
+    .footer-brand p {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #A9C2E8;
+      max-width: 380px;
+    }
+
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul li {
+      margin-bottom: 10px;
+      font-size: 0.88rem;
+    }
+
+    .footer-col ul li a:hover {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: #8FAEDB;
+    }
+
+    .team-badge {
+      background: rgba(59, 105, 177, 0.3);
+      border: 1px solid rgba(107, 154, 219, 0.35);
+      color: var(--white);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .identity-grid,
+      .cta-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mvv-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 86px;
+        left: 0;
+        right: 0;
+        background: var(--navy-deep);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 24px;
+        border-radius: 0;
+        border: none;
+        border-bottom: 2px solid var(--horizon-light);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-btn {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        display: none;
+        margin-top: 6px;
+        box-shadow: none;
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      .nav-item:hover .submenu,
+      .nav-item.submenu-open .submenu {
+        display: block;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .palette-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-metrics {
+        grid-template-columns: 1fr;
+      }
+
+      table.service-table th,
+      table.service-table td {
+        padding: 12px 16px;
+      }
+    }
+
+    /* PÁGINA DEDICADA DE SERVIÇO */
+    .service-hero {
+      position: relative;
+      background: radial-gradient(circle at 80% 35%, #4A7ED0 0%, #3B69B1 45%, #1B365D 100%);
+      color: var(--white);
+      padding: 72px 0 82px;
+      overflow: hidden;
+    }
+
+    .breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #DCE9FC;
+      background: rgba(18, 37, 66, 0.55);
+      border: 1px solid rgba(141, 182, 240, 0.35);
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--white);
+      text-decoration: underline;
+    }
+
+    .service-hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .service-hero h1 {
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      font-weight: 900;
+      line-height: 1.12;
+      margin-bottom: 16px;
+    }
+
+    .service-hero h1 span {
+      color: #B4D2FF;
+    }
+
+    .service-hero-lead {
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 28px;
+      max-width: 660px;
+    }
+
+    .kpi-card-box {
+      background: linear-gradient(160deg, rgba(27, 54, 93, 0.92) 0%, rgba(18, 37, 66, 0.96) 100%);
+      border: 1.5px solid rgba(141, 182, 240, 0.4);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .kpi-card-box h3 {
+      font-size: 1.05rem;
+      color: #B4D2FF;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .kpi-grid-mini {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .kpi-box-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .kpi-box-item strong {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .kpi-box-item span {
+      font-size: 0.78rem;
+      color: #D2E4FF;
+      line-height: 1.35;
+      display: block;
+    }
+
+    .detail-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .detail-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--royal);
+      transition: var(--transition);
+    }
+
+    .detail-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .detail-card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: rgba(59, 105, 177, 0.12);
+      color: var(--royal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+    }
+
+    .detail-card h3 {
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .detail-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .protocol-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .step-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--royal) 0%, var(--navy) 100%);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .step-box h4 {
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .step-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .service-nav-footer {
+      background: var(--bg-soft);
+      padding: 40px 0;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .service-nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 980px) {
+      .service-hero-grid,
+      .detail-grid-3,
+      .protocol-steps {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- TOP BAR OPERACIONAL -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="status-live">
+        <span class="pulse-dot"></span>
+        CENTRAL DE MONITORAMENTO & TELEMETRIA 24/7 ATIVA — RIBAS DO RIO PARDO, MS
+      </div>
+      <div class="top-meta">
+        <span>Foco Operacional: Polo Industrial & Florestal Suzano</span>
+        <span>Atendimento B2B Especializado</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#inicio" class="brand-lockup">
+        <!-- SVG Logo Compacto -->
+        <svg width="56" height="38" viewBox="0 0 260 175" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logotipo Rio Pardo Segurança Logística">
+          <!-- Asas Laterais -->
+          <path d="M84 52H12L26 80H40L52 106H88L84 52Z" fill="#FFFFFF"/>
+          <path d="M176 52H248L234 80H220L208 106H172L176 52Z" fill="#FFFFFF"/>
+          <!-- Escudo Protetor Externo -->
+          <path d="M130 12L182 30V88C182 124 156 149 130 162C104 149 78 124 78 88V30L130 12Z" fill="#FFFFFF"/>
+          <!-- Interior do Escudo -->
+          <path d="M130 26L169 40V87C169 116 149 136 130 147C111 136 91 116 91 87V40L130 26Z" fill="#3B69B1"/>
+          <!-- Caminhão -->
+          <rect x="97" y="57" width="44" height="36" rx="4" fill="#FFFFFF"/>
+          <path d="M144 66H160L168 79V93H144V66Z" fill="#FFFFFF"/>
+          <path d="M148 70H158L163 79H148V70Z" fill="#3B69B1"/>
+          <circle cx="111" cy="96" r="8" fill="#FFFFFF" stroke="#3B69B1" stroke-width="3"/>
+          <circle cx="156" cy="96" r="8" fill="#FFFFFF" stroke="#3B69B1" stroke-width="3"/>
+          <!-- Seta de Fluxo Contínuo -->
+          <path d="M74 75H122V67L138 79L122 91V83H74V75Z" fill="#3B69B1"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">RIO PARDO</span>
+          <span class="brand-sub">Segurança Logística</span>
+        </div>
+      </a>
+
+      <nav aria-label="Menu Principal">
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-item has-submenu">
+            <a href="index.html#servicos" class="nav-btn">01 - Serviços <span class="caret">▼</span></a>
+                        <ul class="submenu">
+              <li><a href="servico-01.html">Serviço 01</a></li>
+              <li><a href="servico-02.html">Serviço 02</a></li>
+              <li><a href="servico-03.html">Serviço 03</a></li>
+              <li><a href="servico-04.html">Serviço 04</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#apresentacao" class="nav-btn">02 - Sobre nós</a>
+          </li>
+          <li class="nav-item">
+            <a href="index.html#identidade" class="nav-btn">03 - Provas | Cases</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contato" class="nav-btn">04 - Contato</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">☰</button>
+    </div>
+  </header>
+
+
+  <!-- HERO DO SERVIÇO -->
+  <section class="service-hero">
+    <div class="radar-bg" aria-hidden="true">
+      <div class="radar-ring"></div>
+      <div class="radar-ring"></div>
+      <div class="radar-ring"></div>
+    </div>
+
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Início</a>
+        <span>/</span>
+        <a href="index.html#servicos">Serviços</a>
+        <span>/</span>
+        <span style="color: #FFFFFF;">Serviço 02 • Pilar B</span>
+      </div>
+
+      <div class="service-hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span>🛡️</span> Serviço 02 • Pilar B • Polo Industrial Suzano – MS
+          </div>
+          <h1>Segurança no Transporte <span>Rodoviário e Florestal 24/7</span></h1>
+          <p class="service-hero-lead">Central de monitoramento ativo, telemetria embarcada, cercas eletrônicas em rotas florestais e pronta resposta para proteger cargas de madeira e celulose da origem ao porto.</p>
+          <div class="hero-actions" style="margin-bottom: 0;">
+            <a href="#escopo-detalhado" class="btn btn-white">Ver Escopo e Investimentos</a>
+            <a href="#contato" class="btn btn-outline-white">Solicitar Proposta Técnica</a>
+          </div>
+        </div>
+
+        <aside class="kpi-card-box">
+          <h3>Indicadores de Performance (SLA)</h3>
+          <div class="kpi-grid-mini">
+            <div class="kpi-box-item">
+              <strong>-84%</strong>
+              <span>Redução em paradas não programadas</span>
+            </div>
+            <div class="kpi-box-item">
+              <strong>15 min</strong>
+              <span>SLA máximo de acionamento de pronta resposta</span>
+            </div>
+            <div class="kpi-box-item">
+              <strong>24/7</strong>
+              <span>Torre de Controle Logístico dedicada</span>
+            </div>
+            <div class="kpi-box-item">
+              <strong>99,98%</strong>
+              <span>Integridade de entregas sem sinistros</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILARES TÉCNICOS DO SERVIÇO -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Torre de Controle & Gerenciamento de Risco Viário</span>
+        <h2>Visibilidade Total em Rodovias Federais, Estaduais e Estradas Florestais</h2>
+        <p>O escoamento da produção entre os hortos florestais, a fábrica em Ribas do Rio Pardo e os terminais ferroviários ou portuários exige monitoramento contínuo contra desvios de rota, fadiga ao volante e roubo de cargas.</p>
+      </div>
+
+      <div class="detail-grid-3">
+        <div class="detail-card">
+          <div class="detail-card-icon">🛰️</div>
+          <h3>Torre de Controle e Rastreamento Híbrido (GPS + Satelital)</h3>
+          <p>Cobertura ininterrupta mesmo em áreas remotas de colheita florestal sem sinal celular, combinando rastreadores redundantes, sensores de desengate de carreta e bloqueio remoto homologado.</p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-icon">🧠</div>
+          <h3>Telemetria Comportamental e Sensor de Fadiga</h3>
+          <p>Monitoramento em tempo real de velocidade por trecho (seco/chuva), frenagens bruscas e câmeras embarcadas com inteligência artificial que alertam sinais de sonolência ou distração do motorista.</p>
+        </div>
+        <div class="detail-card">
+          <div class="detail-card-icon">🚓</div>
+          <h3>Viaturas de Apoio e Escolta Tática Especializada</h3>
+          <p>Equipes posicionadas estrategicamente ao longo da BR-262 e corredores de exportação para atendimento imediato a panes mecânicas, bloqueios de via ou alertas críticos de segurança.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLUXO OPERACIONAL -->
+  <section class="about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Metodologia & Governança</span>
+        <h2>Fluxo Operacional Padronizado (4 Etapas)</h2>
+        <p>Protocolos auditáveis alinhados às diretrizes de saúde, segurança e meio ambiente da cadeia de papel e celulose.</p>
+      </div>
+
+      <div class="protocol-steps">
+        <div class="step-box">
+          <span class="step-num">01. Checklist Pré-Viagem</span>
+          <p>Inspeção rigorosa de pneus, freios, iluminação, travas de carga e teste de comunicação dos rastreadores antes da partida.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">02. Espelhamento de Viagem</span>
+          <p>Abertura do plano de viagem na Central 24h com definição de cercas eletrônicas, pontos de parada autorizados e metas de velocidade.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">03. Gestão Ativa de Alertas</span>
+          <p>Tratamento imediato pela torre de controle em caso de perda de sinal, abertura de portas, desvio de rota ou alerta de fadiga.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">04. Encerramento & Relatório</span>
+          <p>Baixa da viagem no destino com emissão de indicador de desempenho de risco para a transportadora e o embarcador.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABELA DE SOLUÇÕES E VALORES -->
+  <section id="escopo-detalhado">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Detalhamento Comercial B2B</span>
+        <h2>Escopo Técnico e Investimento Médio — Serviço 02</h2>
+        <p>Valores médios estimados para dimensionamento de contratos corporativos em Ribas do Rio Pardo – MS.</p>
+      </div>
+
+      <div class="price-toggle-bar">
+        <button type="button" class="toggle-btn" id="togglePricesBtn">
+          👁️ Ocultar / Exibir Estimativas de Valores
+        </button>
+      </div>
+
+      <article class="pillar-card">
+        <div class="pillar-head">
+          <div class="pillar-head-info">
+            <span class="pillar-code">Serviço 02 • Pilar B</span>
+            <h3>Segurança no Transporte Rodoviário e Florestal</h3>
+            <p>Central de monitoramento ativo, telemetria embarcada, cercas eletrônicas em rotas florestais e pronta resposta para proteger cargas de madeira e celulose da origem ao porto.</p>
+          </div>
+          <a href="#contato" class="btn btn-white" style="padding: 10px 18px; font-size: 0.82rem;">Cotar Serviço 02</a>
+        </div>
+        <div class="service-table-wrap">
+          <table class="service-table">
+            <thead>
+              <tr>
+                <th>Solução & Escopo Técnico</th>
+                <th class="price-col">Valor Médio Estimado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Central de monitoramento de veículos 24 horas</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Operadores especializados em gerenciamento de risco em escala 12x36 ininterrupta.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 25 a 60 mil/mês (operadores em escala)</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Rastreamento de cargas por GPS e comunicação satelital</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Monitoramento contínuo de posição, ignição, desengate e iscas eletrônicas.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 60 a 150 por veículo/mês</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Monitoramento de velocidade e comportamento dos motoristas</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Telemetria avançada com ranking de condução segura e sensor de fadiga.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 30 a 90/veículo (telemetria) ou R$ 150 a 350 c/ câmera</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Identificação automática de paradas não programadas</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Alertas sonoros e visuais na torre para paradas fora de pontos homologados.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">Incluso no pacote de rastreamento GPS / telemetria</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Gestão de alertas de risco durante as viagens</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Protocolo de contato ativo com condutor e acionamento de contingência.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 5 a 15 mil/mês</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Inspeção técnica de veículos antes das viagens</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Checklist digital de 42 itens de segurança viária e integridade estrutural.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 40 a 120/inspeção ou R$ 10 a 20 mil/mês (equipe fixa)</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Acompanhamento de ocorrências nas rotas</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Deslocamento de viatura de apoio para sinalização, suporte e preservação da carga.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 12 a 25 mil/mês (viatura de apoio)</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="service-name"><span class="service-dot"></span>Prevenção de furtos, roubos e desvios de cargas</div>
+                  <div style="font-size: 0.83rem; color: var(--text-muted); margin-left: 18px; margin-top: 3px;">Inteligência de rotas críticas e escolta armada velada ou ostensiva.</div>
+                </td>
+                <td class="price-col"><span class="price-badge">R$ 10 a 30 mil/mês (gestão) + R$ 2 a 6 mil/viagem (escolta)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- NAVEGAÇÃO ENTRE SERVIÇOS -->
+  <div class="service-nav-footer">
+    <div class="container service-nav-flex">
+      <a href="servico-01.html" class="btn btn-outline-white" style="color: var(--navy); border-color: var(--royal); background: var(--white);">← Anterior: Serviço 01 — Segurança Patrimonial</a>
+      <a href="servico-03.html" class="btn btn-primary">Próximo: Serviço 03 — Pátios & Cargas →</a>
+    </div>
+  </div>
+
+  <!-- CTA & FORMULÁRIO -->
+  <section class="cta-section" id="contato">
+    <div class="container cta-grid">
+      <div class="cta-content">
+        <span class="section-tag" style="background: rgba(255,255,255,0.16); color: #FFFFFF;">Dimensionamento Sob Medida</span>
+        <h2>Solicite uma Proposta para Serviço 02</h2>
+        <p>
+          Nossa engenharia operacional realiza visita técnica na unidade ou terminal em Ribas do Rio Pardo – MS para adequar efetivo, tecnologia e SLAs às metas da sua operação.
+        </p>
+        <ul class="cta-highlights">
+          <li><span class="check-circle">✓</span> Mobilização rápida com equipes homologadas</li>
+          <li><span class="check-circle">✓</span> Relatórios gerenciais e indicadores em tempo real</li>
+          <li><span class="check-circle">✓</span> Conformidade total com normas trabalhistas e NRs</li>
+        </ul>
+      </div>
+
+      <form class="quote-form" id="quoteForm">
+        <h3>Cotação Técnica — Serviço 02</h3>
+        <p class="form-sub">Preencha os dados abaixo para receber o estudo de implantação.</p>
+
+        <div class="form-group">
+          <label for="empresa">Empresa / Unidade Operacional</label>
+          <input type="text" id="empresa" name="empresa" placeholder="Ex.: Suzano — Unidade Ribas do Rio Pardo" required />
+        </div>
+
+        <div class="form-group">
+          <label for="responsavel">Nome do Solicitante e Cargo</label>
+          <input type="text" id="responsavel" name="responsavel" placeholder="Ex.: Gestor de Logística / Segurança Patrimonial" required />
+        </div>
+
+        <div class="form-group">
+          <label for="pilar">Pilar de Serviço Selecionado</label>
+          <select id="pilar" name="pilar" required>
+            <option value="Pilar A - Segurança Patrimonial e Controle de Acesso">Pilar A — Segurança Patrimonial e Controle de Acesso</option>
+            <option value="Pilar B - Segurança no Transporte e nas Estradas" selected>Pilar B — Segurança no Transporte e nas Estradas</option>
+            <option value="Pilar C - Segurança nos Pátios e Operações de Carga">Pilar C — Segurança nos Pátios e Operações de Carga</option>
+            <option value="Pilar D - Serviços Especializados de Prevenção">Pilar D — Serviços Especializados de Prevenção</option>
+            <option value="Pacote Integrado (4 Pilares)">Pacote Integrado Completo (04 Pilares)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="escopo">Escopo Estimado (Postos, Frota ou Demanda)</label>
+          <textarea id="escopo" name="escopo" rows="3" placeholder="Informe quantidade estimada de postos, veículos ou turnos..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Solicitação de Proposta</button>
+        <div class="form-feedback" id="formFeedback"></div>
+      </form>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-lockup">
+            <svg width="48" height="32" viewBox="0 0 260 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M84 52H12L26 80H40L52 106H88L84 52Z" fill="#FFFFFF"/>
+              <path d="M176 52H248L234 80H220L208 106H172L176 52Z" fill="#FFFFFF"/>
+              <path d="M130 12L182 30V88C182 124 156 149 130 162C104 149 78 124 78 88V30L130 12Z" fill="#FFFFFF"/>
+              <path d="M130 26L169 40V87C169 116 149 136 130 147C111 136 91 116 91 87V40L130 26Z" fill="#3B69B1"/>
+              <rect x="97" y="57" width="44" height="36" rx="4" fill="#FFFFFF"/>
+              <path d="M144 66H160L168 79V93H144V66Z" fill="#FFFFFF"/>
+              <path d="M148 70H158L163 79H148V70Z" fill="#3B69B1"/>
+              <circle cx="111" cy="96" r="8" fill="#FFFFFF" stroke="#3B69B1" stroke-width="3"/>
+              <circle cx="156" cy="96" r="8" fill="#FFFFFF" stroke="#3B69B1" stroke-width="3"/>
+              <path d="M74 75H122V67L138 79L122 91V83H74V75Z" fill="#3B69B1"/>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-title">RIO PARDO</span>
+              <span class="brand-sub">Segurança Logística</span>
+            </div>
+          </div>
+          <p>
+            <strong>Rio Pardo Segurança Logística e Patrimonial Ltda.</strong><br />
+            “Protegendo operações. Movimentando resultados. Compromisso, confiança e excelência em cada serviço.”
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação Institucional</h4>
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="index.html#apresentacao">Apresentação & Ficha Técnica</a></li>
+            <li><a href="index.html#missao-visao">Missão, Visão e Valores</a></li>
+            <li><a href="index.html#servicos">Portfólio de 04 Pilares</a></li>
+            <li><a href="index.html#identidade">Paleta & Simbologia</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Base Operacional</h4>
+          <ul>
+            <li>📍 Ribas do Rio Pardo – MS</li>
+            <li>🏭 Polo Industrial e Florestal Suzano</li>
+            <li>🏢 Sociedade Empresária Limitada (LTDA)</li>
+            <li>🛡️ Operação B2B • Regime 24/7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Rio Pardo Segurança Logística e Patrimonial Ltda. Todos os direitos reservados.</span>
+        <span class="team-badge">Projeto Integrador • Equipe: Ana Júlia, Kesley e Luanna</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile e suporte a toque no submenu
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    const submenuParent = document.querySelector('.has-submenu');
+
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    if (submenuParent) {
+      const parentBtn = submenuParent.querySelector('.nav-btn');
+      parentBtn.addEventListener('click', (e) => {
+        if (window.innerWidth <= 980) {
+          e.preventDefault();
+          submenuParent.classList.toggle('submenu-open');
+        }
+      });
+    }
+
+    // Filtro por pilares
+    const tabs = document.querySelectorAll('.pillar-tab');
+    const cards = document.querySelectorAll('.pillar-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        const filter = tab.getAttribute('data-filter');
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-pillar') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Selecionar pilar ao clicar nos itens do submenu de Serviços
+    document.querySelectorAll('[data-select-pillar]').forEach(link => {
+      link.addEventListener('click', () => {
+        const targetPillar = link.getAttribute('data-select-pillar');
+        const targetTab = document.querySelector(`.pillar-tab[data-filter="${targetPillar}"]`);
+        if (targetTab) {
+          targetTab.click();
+        }
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Alternar exibição de estimativas de valores
+    const togglePricesBtn = document.getElementById('togglePricesBtn');
+    togglePricesBtn.addEventListener('click', () => {
+      document.body.classList.toggle('hide-prices');
+    });
+
+    // Envio de proposta B2B com feedback visual na página
+    const quoteForm = document.getElementById('quoteForm');
+    const formFeedback = document.getElementById('formFeedback');
+
+    quoteForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      try {
+        const empresa = document.getElementById('empresa').value.trim();
+        const pilar = document.getElementById('pilar').value;
+        formFeedback.style.display = 'block';
+        formFeedback.textContent = `✓ Solicitação registrada para "${empresa}" (${pilar}). Nossa equipe técnica em Ribas do Rio Pardo – MS entrará em contato em breve.`;
+        quoteForm.reset();
+      } catch (err) {
+        formFeedback.style.display = 'block';
+        formFeedback.textContent = 'Não foi possível processar a solicitação no momento. Tente novamente.';
+      }
+    });
+  </script>
+</body>
+</html>
